@@ -13,6 +13,12 @@
       "source": "./",
       "description": "Comprehensive skills, sub-agents, and commands for Android/KMP — Clean Architecture, Jetpack Compose, coroutines, TDD, Wear OS, TV, XR, and more.",
       "version": "1.0.0",
+      "author": {
+        "name": "Ali Rezaiyan"
+      },
+      "homepage": "https://github.com/rezaiyan/android-kmp-claude-playbook",
+      "repository": "https://github.com/rezaiyan/android-kmp-claude-playbook",
+      "license": "MIT",
       "category": "mobile",
       "tags": [
         "android",
