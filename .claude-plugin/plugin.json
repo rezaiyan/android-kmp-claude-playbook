@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Comprehensive Claude Code toolkit for Android and Kotlin Multiplatform — skills, sub-agents, and commands enforcing Clean Architecture, Compose best practices, KMP patterns, and more.",
   "author": {
-    "name": "rezaiyan",
+    "name": "Ali Rezaiyan",
     "url": "https://github.com/rezaiyan"
   },
   "license": "MIT",
