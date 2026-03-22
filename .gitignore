@@ -1,0 +1,9 @@
+# IDE
+.idea/
+
+# Claude Code local settings (personal permissions, not shareable)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
