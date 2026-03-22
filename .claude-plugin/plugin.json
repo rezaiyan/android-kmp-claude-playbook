@@ -1,0 +1,28 @@
+{
+  "name": "android-kmp-playbook",
+  "version": "1.0.0",
+  "description": "Comprehensive Claude Code toolkit for Android and Kotlin Multiplatform — skills, sub-agents, and commands enforcing Clean Architecture, Compose best practices, KMP patterns, and more.",
+  "author": {
+    "name": "rezaiyan",
+    "url": "https://github.com/rezaiyan"
+  },
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "kotlin",
+    "kmp",
+    "kotlin-multiplatform",
+    "jetpack-compose",
+    "clean-architecture",
+    "coroutines",
+    "tdd",
+    "wear-os",
+    "android-tv",
+    "xr"
+  ],
+  "skills": "./.claude/skills/",
+  "agents": "./.claude/agents/",
+  "commands": [
+    "./.claude/commands/migrate.md"
+  ]
+}

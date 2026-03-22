@@ -1,0 +1,27 @@
+{
+  "name": "android-kmp-playbook",
+  "owner": {
+    "name": "rezaiyan"
+  },
+  "metadata": {
+    "description": "Claude Code toolkit for Android and Kotlin Multiplatform development",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "android-kmp-playbook",
+      "source": "./",
+      "description": "Comprehensive skills, sub-agents, and commands for Android/KMP — Clean Architecture, Jetpack Compose, coroutines, TDD, Wear OS, TV, XR, and more.",
+      "version": "1.0.0",
+      "category": "mobile",
+      "tags": [
+        "android",
+        "kotlin",
+        "kmp",
+        "kotlin-multiplatform",
+        "jetpack-compose",
+        "clean-architecture"
+      ]
+    }
+  ]
+}

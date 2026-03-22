@@ -1,6 +1,21 @@
 # Android & KMP Claude Code Playbook
 
-A drop-in Claude Code toolkit for Android and Kotlin Multiplatform (KMP) projects. Copy the `.claude/` directory and `CLAUDE.md` into your project and Claude will follow Android/KMP best practices automatically.
+A Claude Code plugin for Android and Kotlin Multiplatform (KMP) projects — 16 skills, 8 sub-agents, and 1 command that enforce Clean Architecture, Compose best practices, KMP patterns, TDD, and more.
+
+## Install as a plugin
+
+```
+/plugin marketplace add rezaiyan/android-kmp-claude-playbook
+```
+
+That's it. Skills and agents load automatically based on what you're working on.
+
+## Manual install (copy-paste)
+
+If you prefer not to use the plugin system:
+
+1. Copy `.claude/` and `CLAUDE.md` into the root of your Android/KMP project.
+2. Open the project in Claude Code — rules and skills load automatically.
 
 ## What's included
 
@@ -9,16 +24,11 @@ A drop-in Claude Code toolkit for Android and Kotlin Multiplatform (KMP) project
 ├── agents/       # Sub-agents for specialized autonomous tasks
 ├── skills/       # Topic-specific reference skills (loaded on demand)
 └── commands/     # Custom slash commands
-CLAUDE.md         # Project instructions Claude reads automatically
+.claude-plugin/
+├── plugin.json       # Plugin manifest
+└── marketplace.json  # Marketplace metadata
+CLAUDE.md             # Project instructions Claude reads automatically
 ```
-
-## Quick start
-
-1. Copy `.claude/` and `CLAUDE.md` into the root of your Android/KMP project.
-2. Open your project in Claude Code — the rules and skills load automatically.
-3. Use skills on demand with `/skill <name>` or let Claude load them by context.
-
-That's it. No configuration needed.
 
 ## Skills
 
